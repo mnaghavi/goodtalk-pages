@@ -48,7 +48,7 @@
           "isPartOf": {
             "@id": "https://good-talk.app/#website"
           },
-          "dateModified": "2026-08-20"
+          "dateModified": "2026-12-03"
         },
         {
           "@type": "BreadcrumbList",
@@ -129,7 +129,7 @@
       <h1>Privacy Policy</h1>
       <p>
         This Privacy Policy describes how GoodTalk collects, uses, stores, and discloses information in connection
-        with the GoodTalk website, iPhone app, and related support and subscription services.
+        with the GoodTalk website, iPhone app, the Aria bot on Telegram, and related support and subscription services.
       </p>
       <p>
         GoodTalk may also process account details, messages, profile settings, optional discovery data, and support
@@ -179,6 +179,13 @@
             rather than exposing raw contact lists in the product interface.
           </p>
         </article>
+        <article class="policy-card">
+          <h3>Aria on Telegram</h3>
+          <p>
+            If you chat with Aria on Telegram, GoodTalk receives your Telegram user ID, first name, language setting,
+            and the messages you send to the bot, and keeps your chat with Aria on its servers.
+          </p>
+        </article>
       </div>
     </section>
 
@@ -223,7 +230,9 @@
           <h3>Subscriptions and Premium</h3>
           <p>
             GoodTalk uses App Store subscription information to manage Premium access, restore purchases,
-            and determine free versus Premium feature availability.
+            and determine free versus Premium feature availability. For subscriptions paid with Telegram Stars,
+            GoodTalk receives the payment amount, payment identifier, and renewal date from Telegram, not your
+            payment card details.
           </p>
         </article>
 
@@ -277,6 +286,13 @@
           </p>
         </article>
         <article class="policy-card">
+          <h3>Telegram</h3>
+          <p>
+            The Aria bot runs on Telegram, which delivers messages between you and the bot and processes Stars
+            payments. Telegram's own privacy policy applies to your use of Telegram.
+          </p>
+        </article>
+        <article class="policy-card">
           <h3>App-level settings and preferences</h3>
           <p>
             GoodTalk stores local preferences such as selected defaults and presentation choices so the app
@@ -318,7 +334,8 @@
             <li>Adjust notification and sound preferences</li>
             <li>Choose AI-assisted response preferences where available</li>
             <li>Allow, revoke, or re-enable AI data sharing for OpenAI-powered features</li>
-            <li>Manage Premium through the App Store</li>
+            <li>Manage Premium through the App Store, or a Telegram subscription in Telegram's settings</li>
+            <li>Delete your Aria chat on Telegram by sending <strong>/delete</strong> to the bot</li>
             <li>Allow or decline use of the advertising identifier for ad-campaign measurement</li>
           </ul>
         </article>
@@ -345,7 +362,7 @@
           <h2>Full policy and legal disclosures.</h2>
         </div>
         <p>
-          Last updated: October 16, 2026. This section contains the fuller policy language, legal disclosures, and
+          Last updated: December 3, 2026. This section contains the fuller policy language, legal disclosures, and
           contact paths related to the collection, use, disclosure, retention, and deletion of information.
         </p>
       </div>
@@ -356,8 +373,8 @@
           <p>
             GoodTalk is developed, owned, and operated by <strong>Aphelion Software</strong> in Ontario, Canada. Aphelion Software is
             responsible for personal information under its control and for this Privacy Policy. This Privacy Policy
-            applies to the GoodTalk website, the GoodTalk iPhone app, and related support and Premium flows that link
-            to this page.
+            applies to the GoodTalk website, the GoodTalk iPhone app, the Aria bot on Telegram, and related support and
+            Premium flows that link to this page.
           </p>
           <p>
             Questions, complaints, access requests, correction requests, deletion requests, and other privacy
@@ -371,7 +388,7 @@
         <article class="legal-fine-print-card">
           <h3>Categories of data</h3>
           <p>
-            Depending on how you use GoodTalk, the app may process account identifiers, profile information, message content, draft content, Talk context, timestamps, presence and visibility settings, phone verification data, discoverability settings, optional contact-matching inputs, notification tokens, subscription status, AI data-sharing consent status, app activity such as features used, device and advertising identifiers used for ad-campaign measurement together with your App Tracking Transparency choice, your optional answer to how you heard about GoodTalk, and support communications.
+            Depending on how you use GoodTalk, the app may process account identifiers, profile information, message content, draft content, Talk context, timestamps, presence and visibility settings, phone verification data, discoverability settings, optional contact-matching inputs, notification tokens, subscription status, AI data-sharing consent status, app activity such as features used, device and advertising identifiers used for ad-campaign measurement together with your App Tracking Transparency choice, your optional answer to how you heard about GoodTalk, Telegram user ID, first name, language setting and Telegram Stars payment records if you use the Aria bot, and support communications.
           </p>
         </article>
 
@@ -392,7 +409,7 @@
         <article class="legal-fine-print-card">
           <h3>Providers and processing partners</h3>
           <p>
-            GoodTalk relies on service providers to operate the app. Based on the current app stack, those providers may include Apple for App Store billing, Sign in with Apple, and platform services; Google for Sign in with Google; Firebase and Google Cloud for authentication, messaging, storage, notifications, and server-side functions; OpenAI for AI-assisted processing used by Private Coach and Aria after the requesting user allows AI data sharing; and Adjust for measuring which of GoodTalk's own ad campaigns lead to app installs and selected in-app milestones. If GoodTalk enables an additional advertising partner, this policy will be updated before that partner receives data.
+            GoodTalk relies on service providers to operate the app. Based on the current app stack, those providers may include Apple for App Store billing, Sign in with Apple, and platform services; Google for Sign in with Google; Firebase and Google Cloud for authentication, messaging, storage, notifications, and server-side functions; OpenAI for AI-assisted processing used by Private Coach and Aria after the requesting user allows AI data sharing; Telegram for delivering Aria bot messages and processing Stars payments; and Adjust for measuring which of GoodTalk's own ad campaigns lead to app installs and selected in-app milestones. If GoodTalk enables an additional advertising partner, this policy will be updated before that partner receives data.
           </p>
           <p>
             GoodTalk shares personal information with service providers only where reasonably necessary to operate,
@@ -422,6 +439,11 @@
         <article class="legal-fine-print-card">
           <h3>OpenAI processing details</h3>
           <p>
+            On Telegram, Aria's opening message says that chatting with her means agreeing to this policy, and your
+            first message to the bot is that agreement. Your messages to the bot are then sent to OpenAI to write
+            Aria's replies. To stop, stop messaging the bot or delete your data with <strong>/delete</strong>.
+          </p>
+          <p>
             For AI features, GoodTalk sends only the data needed for the requested AI task and only within the
             consent scope described above. GoodTalk uses OpenAI API services. OpenAI states that API data is not
             used to train or improve OpenAI models unless the API customer opts in, and that abuse-monitoring logs
@@ -441,6 +463,13 @@
             Messages you sent to other people stay in their chats as part of their message history, shown from a deleted
             account. As soon as they delete that chat too, it is gone. Records of app activity may be kept for app
             behavior analysis.
+          </p>
+          <p>
+            Sending <strong>/delete</strong> to the Aria bot on Telegram deletes your bot account, your chat with Aria
+            and what Aria remembers about you, and stops a Telegram subscription from renewing. Records of Stars
+            payments are kept for billing and refunds. A count of the free messages you used is kept under an encoded
+            form of your Telegram ID, so that deleting does not reset them. Messages still shown in your Telegram app are removed when you
+            delete the chat in Telegram.
           </p>
           <p>
             If an account was blocked for abuse or harassment, GoodTalk keeps a record of that block and a one-way
@@ -479,7 +508,7 @@
         <article class="legal-fine-print-card">
           <h3>International processing and updates</h3>
           <p>
-            Service providers used to operate GoodTalk may process information in Canada, the United States, or other countries where they operate. Data protection rules can differ across jurisdictions, and information processed in another country may be accessible to courts, law enforcement and national security authorities there. GoodTalk may update this Privacy Policy as the app changes, and the effective date at the top of this legal section will be updated when material revisions are made.
+            Service providers used to operate GoodTalk may process information in Canada, the United States, or other countries where they operate. Data protection rules can differ across jurisdictions, and information processed in another country may be accessible to courts, law enforcement and national security authorities there. GoodTalk may update this Privacy Policy as the service changes. When we make material changes, we will update the date at the top of this legal section and give additional notice where appropriate. If you continue using GoodTalk, including the Aria bot on Telegram, after an update takes effect, the updated policy applies to you. Where the law requires your consent for a change, we will ask for it instead.
           </p>
         </article>
       </div>
